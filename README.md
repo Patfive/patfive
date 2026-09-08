@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Patrick 👋
 
-<!--
-**Patfive/patfive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | SQL · Power BI · BigQuery**
 
-Here are some ideas to get you started:
+16+ years of operations leadership at Bank of the Philippine Islands, including hands-on experience building Power BI dashboards, leading a Data Management Team, and driving KPI/SLA reporting for a 150+ employee division. Now transitioning that operational analytics expertise into a dedicated Data Analyst role — bringing real business context to every project, not just technical execution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🟢 **Actively seeking Remote Data Analyst opportunities** across Tech, Healthcare, and Financial Services — reach out via LinkedIn or email below.
+
+## 🔧 Tools & Skills
+**BigQuery** · **SQL** · **Power BI** (DAX, data modeling) · **Excel** (incl. VBA)
+
+## 📊 Featured Project
+**[Superstore Sales & Operations Analysis](https://github.com/Patfive/superstore-analytics)**
+A KRA-driven analysis of profitability, operations, and customer behavior for a retail business.
+- 6 validated SQL views in BigQuery, each with documented data-quality checks
+- 5-page interactive Power BI dashboard
+- Includes two hypotheses that were tested and *disconfirmed* by the data — reported honestly, not hidden
+
+## 🧭 What I'm Working On
+Currently building out projects in **Tech (SaaS/customer churn)**, with Healthcare next — same stack, same validation-first approach.
+
+## 📫 Let's Connect
+[LinkedIn](https://www.linkedin.com/in/patrick-cinco-b95a18419/) · [Email](mailto:pilcinco@gmail.com)
