@@ -9,7 +9,14 @@
 ## 🔧 Tools & Skills
 **BigQuery** · **SQL** · **Power BI** (DAX, data modeling) · **Excel** (incl. VBA)
 
-## 📊 Featured Project
+## 📊 Featured Projects
+
+**[Google Play Store Analytics](https://github.com/Patfive/google-play-store-analytics)**
+A KRA-driven analysis of app performance, pricing strategy, sentiment, and market saturation across the Google Play Store.
+- 6 validated SQL views in BigQuery, each with documented data-quality checks
+- 5-page interactive Power BI dashboard
+- Includes a cross-tool data discrepancy (BigQuery vs. Power BI app counts) traced to a case-sensitivity bug and fixed at the SQL source — not patched over in the dashboard
+
 **[Superstore Sales & Operations Analysis](https://github.com/Patfive/superstore-analytics)**
 A KRA-driven analysis of profitability, operations, and customer behavior for a retail business.
 - 6 validated SQL views in BigQuery, each with documented data-quality checks
@@ -17,7 +24,7 @@ A KRA-driven analysis of profitability, operations, and customer behavior for a 
 - Includes two hypotheses that were tested and *disconfirmed* by the data — reported honestly, not hidden
 
 ## 🧭 What I'm Working On
-Currently building out projects in **Tech (SaaS/customer churn)**, with Healthcare next — same stack, same validation-first approach.
+Currently building out a project in **Healthcare**, with the same stack and same validation-first approach.
 
 ## 📫 Let's Connect
 [LinkedIn](https://www.linkedin.com/in/patrick-cinco-b95a18419/) · [Email](mailto:pilcinco@gmail.com)
